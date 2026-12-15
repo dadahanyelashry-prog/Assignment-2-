@@ -12,7 +12,8 @@
   "test:watch": "node scripts/test.js --watch",
   "modules": "node scripts/modules.js",
   "example": "node 07-npm/example.js"
-}
+},
+
   "devDependencies": {
     "jsdom": "^30.1.1",
     "vitest": "^3.2.4"

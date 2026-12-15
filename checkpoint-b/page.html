@@ -1,4 +1,19 @@
-<!--
-  Checkpoint B — your page. Build it to checkpoint-b/spec.md.
-  Look at it with:  npm run open b
--->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Essentials</title>
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+  <h1>Campus Essentials</h1>
+  <button id="narrow">Narrow the list</button>
+  <ul id="list"></ul>
+
+  <script type="module" src="page.js"></script>
+  <script type="module">
+    import { start } from "./page.js";
+    start();
+  </script>
+</body>
+</html>

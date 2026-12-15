@@ -1,7 +1,28 @@
-// Checkpoint B — your behaviour. Build it to checkpoint-b/spec.md.
-//
-// The data is given to you:
 import { items } from "./items.js";
 
-// Export renderItems(list), matching() and start(), as the spec describes.
-// Nothing is started for you. Everything you need is in modules 00 to 13.
+// Draw the given items into #list, replacing what was there.
+export function renderItems(list) {
+  const ul = document.querySelector("#list");
+  ul.innerHTML = "";
+
+  for (const item of list) {
+    const li = document.createElement("li");
+    li.classList.add("row");
+    li.textContent = `${item.name} - ${item.price} EGP`;
+    ul.append(li);
+  }
+}
+
+// Only the items over 100 EGP.
+export function matching() {
+  return items.filter((item) => item.price > 100);
+}
+
+// Show everything, then narrow the list when the button is clicked.
+export function start() {
+  renderItems(items);
+
+  document.querySelector("#narrow").addEventListener("click", () => {
+    renderItems(matching());
+  });
+}
